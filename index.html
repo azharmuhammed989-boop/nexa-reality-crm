@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0d5049" />
+    <title>Nexa Reality CRM</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="model.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <aside>
+      <div class="brand">
+        <svg width="39" height="42" viewBox="0 0 40 42" aria-hidden="true">
+          <path
+            fill="#0c6254"
+            d="M2 38V12L16 3v11l-6 4v20zm12 0V17l8-5 16 10v16h-8V26l-8-5v17z"
+          />
+          <path fill="#a8d14e" d="M22 1l16 10v7L22 8z" />
+        </svg>
+        <div>Nexa<span>REALITY</span></div>
+      </div>
+      <nav aria-label="Workspace" id="menu"></nav>
+      <div class="sidefoot">
+        <div id="mode"></div>
+        <button class="light" id="switch"></button>
+      </div>
+    </aside>
+    <main>
+      <header>
+        <div>
+          <div id="date"></div>
+          <h1 id="title"></h1>
+        </div>
+        <button id="add"></button>
+      </header>
+      <div id="mobileMode"></div>
+      <div id="content"></div>
+      <div class="muted" id="storage"></div>
+    </main>
+    <dialog aria-labelledby="dialogTitle"></dialog>
+    <div id="toast" role="status"></div>
+    <noscript>Please enable JavaScript to use Nexa Reality.</noscript>
+  </body>
+</html>

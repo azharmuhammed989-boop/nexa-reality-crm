@@ -1,0 +1,10 @@
+nexa-*.json
+*.csv
+*.xlsx
+*.sqlite*
+.env*
+node_modules/
+__pycache__/
+.venv/
+.DS_Store
+Nexa_Reality_CRM.html
